@@ -1,0 +1,4 @@
+- Rebranding penuh menjadi LanaVyn oleh Rakha Andrian Maulana.
+- Memperbarui logo, ikon aplikasi Windows dan Android, serta nama paket Android menjadi id.lanavyn.app.
+- Memperbarui keterangan lisensi (GPL-3.0) beserta atribusi sumber terbuka dan komponen pihak ketiga.
+- Menyesuaikan skrip build Android agar mendukung Linux/Termux/AndroidIDE dan Windows.
